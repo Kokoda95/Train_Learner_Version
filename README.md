@@ -1,0 +1,1 @@
+In this training, we will be creating and applying the function that helps to standardize the variables names in order to align with the requrements of other functions. This is usefull especially, when developing the package for data cleaning.
